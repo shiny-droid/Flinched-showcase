@@ -96,14 +96,16 @@ resize any image by its handles and drop in tables of any size.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/matchups.webp" alt="Matchups"><br><b>Matchups</b><br>The meta's archetypes from last month's tournaments, with pick rates, what each Pokémon runs, and your plan against each one with your real record.</td>
-    <td width="50%"><img src="media/mipc.webp" alt="MI PC"><br><b>MI PC and Team Box</b><br>Your saved sets and teams, shared by all your sessions. Send them to the Teambuilder, the calculator or Showdown.</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="media/evs.webp" alt="EVs optimizer"><br><b>EVs optimizer</b><br>Import your team and the teams you expect to face: it finds the spread and nature that outspeed, survive and KO the most opponents.</td>
+    <td width="50%"><img src="media/matchups.webp" alt="Matchups"><br><b>Matchups</b><br>The meta's archetypes from last month's tournaments, with pick rates and what each Pokémon runs, and your plan against each one with your real record.</td>
     <td width="50%"><img src="media/multicalc.webp" alt="Multicalc"><br><b>Multicalc</b><br>Two against two, turn by turn, like a real doubles game: every play of yours against every play of theirs.</td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="media/equipo.webp" alt="Your team" width="100%"><br><b>Your team</b><br>How each of your six performs in your games: win rate when you bring it, best partners, what it struggles against, and the versions of your team over time.</td>
+  </tr>
 </table>
+
+- **MI PC and Team Box.** Your saved sets and teams, shared by all your sessions; send them to the Teambuilder, the calculator or Showdown.
+- **EVs optimizer.** Import your team and the teams you expect to face: it finds the spread and nature that outspeed, survive and KO the most opponents.
 
 - **Flinch, your assistant.** The mascot introduces itself and gives you a tour with an example team ready to go.
 - **Sessions.** Each stage of your prep (a tournament, a team, a version) with its own games, team and regulation.
